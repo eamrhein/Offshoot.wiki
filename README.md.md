@@ -37,6 +37,7 @@ User Story Panel Model
 ***
 
 **Frontend: React, Node.js**
+
 **Backend: MongoDB, Express**
 
 ### Group Members & Work Breakdown
