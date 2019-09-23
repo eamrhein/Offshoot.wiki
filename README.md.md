@@ -36,8 +36,8 @@ User Story Panel Model
 ### Technologies & Technical Challenges
 ***
 
-** Frontend: React, Node.js  **
-** Backend: MongoDB, Express **
+**Frontend: React, Node.js**
+**Backend: MongoDB, Express**
 
 ### Group Members & Work Breakdown
 ***
