@@ -48,7 +48,7 @@ User Story Panel Model
 * Design and draw out the wireframe for user panel - **Ash**
 * Investigate the MERN authentication process - **Carlos, Ash, Ryan, Eric**
 ### Day 1
-* Build the home user index - **Carlos*
+* Build the home user index - **Carlos**
 * Build the Navbar - **Ash**
 * Implement the backend for the panels - **Ryan**
 * Implement the users schema - **Eric**
